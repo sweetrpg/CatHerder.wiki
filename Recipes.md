@@ -124,7 +124,7 @@ Helps you find your cat if it got lost because you forgot to let it back in at n
 
 ## Recipe
 
-![Recipe](https://github.com/sweetrpg/CatHerder/blob/master/images/recipe-aricebo.png)
+![Recipe](https://github.com/sweetrpg/CatHerder/blob/master/images/recipe-radar.png)
 
 Ingredients:
 * Paper
