@@ -1,1 +1,7 @@
 # Items
+
+## Training
+
+## Toys
+
+## Miscellaneous
