@@ -5,4 +5,11 @@ to give it more training points that you can assign to talents.
 
 ## Recipe
 
-...tbd...
+![Training Treat Recipe](https://github.com/sweetrpg/CatHerder/blob/master/images/recipe-training-treat.png)
+
+Ingredients:
+* String
+* Raw Salmon
+* Raw Rabbit
+* Sugar (x3)
+* Catnip (x3)
