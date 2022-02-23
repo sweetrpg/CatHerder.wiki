@@ -6,5 +6,5 @@ giving it to your cat.
 
 ![Catnip](https://github.com/sweetrpg/CatHerder/blob/master/src/main/resources/assets/catherder/textures/item/catnip.png)
 ![Catnip Seeds](https://github.com/sweetrpg/CatHerder/blob/master/src/main/resources/assets/catherder/textures/item/catnip_seeds.png)
-![Wild Catnip](https://github.com/sweetrpg/CatHerder/blob/master/src/main/resources/assets/catherder/textures/item/wild_catnip.png)
+![Wild Catnip](https://github.com/sweetrpg/CatHerder/blob/master/src/main/resources/assets/catherder/textures/block/wild_catnip.png)
 
