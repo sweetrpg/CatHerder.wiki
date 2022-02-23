@@ -1,5 +1,7 @@
 # Catnip
 
-Catnip is used for some recipes, and for making your cat go nuts for a short time.
+![Catnip](xxx)
 
-## Recipe
+In the wild, you may find some catnip. If you collect it, and get some seeds, then you 
+can plant it and grow up more catnip. It's useful for some recipes, and for just 
+giving it to your cat.
